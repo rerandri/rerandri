@@ -14,14 +14,14 @@
 
 - 🎓 Étudiant à **42 Antananarivo** (`rerandri`)
 - 🔭 En ce moment : **AMARA IA**, un assistant IA personnel sur Android
-- 🌱 J'apprends : Flutter/Dart et le génie logiciel
-- 🗣️ Je communique principalement en français
+- 🌱 J'apprends : python, langage C,... et côte backend
+- 🗣️ Je communique principalement en Anglais et français
 
 ## 🛠️ Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,py,dart,flutter,fastapi,php,mysql,wordpress,linux,git" alt="C, Python, FastAPI, PHP, MySQL, WordPress, Linux, Git" />
+<img src="https://skillicons.dev/icons?i=c,py,dart,flutter,fastapi,php,mysql,wordpress,linux,git" alt="C, Python, FastAPI, MySQL, WordPress, Linux, Git" />
 
 </div>
 
