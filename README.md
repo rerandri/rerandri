@@ -2,7 +2,7 @@
 
 # Salut, moi c'est RANDRIAMAROLAZA Réné Amir (rerandri)👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=C+%7C+Python+%7C+Web+%7C+...;J'apprends+en+construisant" alt="Student in Computer Science - C, Python, ..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=C+%7C+Python+%7C+...;J'apprends+en+construisant" alt="Student in Computer Science - C, Python, ..." />
 
 📍 Antananarivo, Madagascar
 
